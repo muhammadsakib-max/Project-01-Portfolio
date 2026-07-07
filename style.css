@@ -1,0 +1,232 @@
+/* Fonts Import From Google Fonts */
+@import url("https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap");
+
+/* Open Sans Font */
+.open-sans {
+  font-family: "Open Sans", sans-serif;
+  font-style: normal;
+}
+
+/* Universal Styles */
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+/* Root Variables */
+
+:root {
+  /* Primary */
+  --color-primary: #181818;
+  --color-secondary: #474747;
+  --color-paragraph: #757575;
+
+  /* Background */
+  --color-bg: #fff8f3;
+
+  /* Focus */
+  --color-focus: #fd6e0a;
+}
+
+a {
+  text-decoration: none;
+}
+/* Logo Styles */
+.logo {
+  font-size: 2.8rem;
+  font-weight: 800;
+}
+.logo span {
+  color: var(--color-focus);
+}
+
+/* Max Width For Container */
+.max-w {
+  max-width: 80vw;
+  margin: 0 auto;
+}
+
+/* Navbar Styles */
+.nav-flex {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 2rem 0;
+}
+.nav-links {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 3.5rem;
+  list-style: none;
+  cursor: pointer;
+}
+.nav-links li a {
+  font-size: 1.2rem;
+  color: var(--color-secondary);
+}
+
+/* Primary Button Styles */
+.primary-btn {
+  background-color: var(--color-focus);
+  color: white;
+  border: none;
+  padding: 0.8rem 1.6rem;
+  border-radius: 0.2rem;
+  font-size: 1.2rem;
+  cursor: pointer;
+}
+.primary-btn:hover {
+  background-color: var(--color-primary);
+  color: white;
+}
+.secondary-btn {
+  background-color: transparent;
+  color: var(--color-focus);
+  border: 2px solid var(--color-focus);
+  padding: 0.8rem 1.6rem;
+  border-radius: 0.2rem;
+  font-size: 1.2rem;
+  cursor: pointer;
+}
+.secondary-btn:hover {
+  background-color: var(--color-primary);
+  border-color: var(--color-primary);
+  color: white;
+}
+
+/* Hero Section Styles */
+.hero {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding-left: 10vw;
+}
+/* Hero Text Styles */
+.hero-text {
+  max-width: 50%;
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+.hero-text h2 {
+  font-size: 2.8rem;
+  color: var(--color-secondary);
+}
+.hero-text h1 {
+  font-size: 5.3rem;
+  color: var(--color-primary);
+}
+.hero-text p {
+  font-size: 1.2rem;
+  color: var(--color-paragraph);
+}
+.hero-btns {
+  display: flex;
+  justify-content: flex-start;
+  align-items: center;
+  gap: 1.8rem;
+  margin-top: 1.5rem;
+}
+/* Hero Image Container Styles */
+.hero-img-container {
+  position: relative;
+  height: 90vh;
+}
+/* Hero Background Image Styles */
+.hero-bg-2 {
+  position: absolute;
+  height: 90%;
+  top: 3.2rem;
+  left: 1.5rem;
+  z-index: -1;
+}
+.hero-bg {
+  position: absolute;
+  bottom: 0;
+  right: 0;
+  z-index: -1;
+}
+.hero-img {
+  position: absolute;
+  bottom: 0;
+  right: -2rem;
+  z-index: 1;
+}
+
+/* About Section Styles */
+
+.about {
+  margin: 8rem auto;
+  padding: 8rem 13rem;
+  text-align: center;
+  background-color: var(--color-bg);
+  border-radius: 0.5rem;
+}
+.about-info {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 3rem;
+  margin-top: 2rem;
+}
+.about h2 {
+  font-size: 2.1rem;
+  font-weight: 700;
+  color: var(--color-primary);
+  padding-bottom: 1.8rem;
+}
+.about-text {
+  font-size: 1.1rem;
+  color: var(--color-paragraph);
+}
+.about-info p {
+  font-size: 1.2rem;
+  color: var(--color-paragraph);
+}
+.about-info h5 {
+  font-size: 1.1rem;
+  font-weight: 700;
+  color: var(--color-secondary);
+}
+/* What I do Section Styles */
+.skills{
+  margin: 8rem auto;
+}
+.skill-title {
+  font-size: 2.1rem;
+  font-weight: 700;
+  color: var(--color-primary);
+  padding-bottom: 1.8rem;
+  text-align: center;
+}
+.skill-text {
+  font-size: 1.1rem;
+  color: var(--color-paragraph);
+  text-align: center;
+  padding: 0 11rem 1.8rem 11rem;
+}
+.skill-cards-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 2rem;
+}
+.skill-cards {
+  padding: 2rem 1rem;
+  border-radius: 0.5rem;
+  box-shadow: 0px 0px 40px rgba(0, 0, 0, 0.1);
+}
+.skill-cards h4 {
+  padding: 1.5rem 0;
+  font-size: 1.2rem;
+  font-weight: 700;
+}
+.skill-cards p{
+  padding-right: 2.8rem;
+  color: var(--color-paragraph);
+  line-height: 1.8rem;
+  padding-bottom: 1.2rem;
+}
