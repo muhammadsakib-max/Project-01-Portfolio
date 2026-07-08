@@ -192,7 +192,7 @@ a {
   color: var(--color-secondary);
 }
 /* What I do Section Styles */
-.skills{
+.skills {
   margin: 8rem auto;
 }
 .skill-title {
@@ -224,9 +224,120 @@ a {
   font-size: 1.2rem;
   font-weight: 700;
 }
-.skill-cards p{
+.skill-cards p {
   padding-right: 2.8rem;
   color: var(--color-paragraph);
   line-height: 1.8rem;
   padding-bottom: 1.2rem;
+}
+.resume-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 4rem;
+}
+.resume-container h3 {
+  font-size: 1.5rem;
+  color: var(--color-secondary);
+  padding-bottom: 1.7rem;
+}
+.resume-title {
+  font-size: 2.1rem;
+  font-weight: 700;
+  color: var(--color-primary);
+  text-align: center;
+  padding-bottom: 5rem;
+}
+.resume-text h4 {
+  color: var(--color-secondary);
+  font-size: 1.5rem;
+}
+.resume-text h5 {
+  color: var(--color-paragraph);
+  font-size: 1.2rem;
+  padding: 0.5rem 0;
+}
+.resume-text p {
+  color: var(--color-paragraph);
+  line-height: 1.7rem;
+  padding-right: 8rem;
+}
+hr {
+  margin: 1.2rem 0;
+  color: var(--color-paragraph);
+}
+.resume {
+  margin-bottom: 8rem;
+}
+.resume-btn {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding-top: 4rem;
+}
+.gallery-title {
+  font-size: 2.1rem;
+  font-weight: 700;
+  color: var(--color-primary);
+  text-align: center;
+  padding-bottom: 5rem;
+}
+
+.gallery-container {
+  columns: 3;
+  column-gap: 20px;
+}
+
+.gallery-item {
+  break-inside: avoid;
+  margin-bottom: 20px;
+}
+
+.gallery-item img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 3px;
+}
+.gallery {
+  margin-bottom: 8rem;
+}
+.footer {
+  background-color: var(--color-bg);
+}
+.footer-section {
+  display: flex;
+  justify-content: space-between;
+  padding: 4rem 0;
+  gap: 4rem;
+}
+.footer-form {
+  display: flex;
+  flex-direction: column;
+  gap: 0.3rem;
+}
+.form-control {
+  padding: 0.8rem 14rem 0.8rem 1rem;
+  border: 0;
+  border-radius: 0.2rem;
+}
+.form-control-textarea {
+  padding: 0.8rem 14rem 0.8rem 1rem;
+  border: 0;
+  border-radius: 0.2rem;
+
+  resize: none;
+  height: 7rem;
+}
+.form-btn {
+  width: fit-content;
+}
+.footer-title {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: var(--color-primary);
+  padding-bottom: 1.7rem;
+}
+.footer {
+  padding-bottom: 4rem;
 }
